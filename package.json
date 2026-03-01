@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@hyperswarm/testnet": "^3.1.4",
     "b4a": "^1.8.0",
     "hypercore": "^11.27.3",
     "hyperswarm": "^4.17.0",
